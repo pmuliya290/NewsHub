@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stay updated with the latest news from around the world">
+    <title>NewsHub - Your Daily News Source</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-newspaper"></i>
+                    <span>NewsHub</span>
+                </a>
+            </div>
+
+            <nav class="nav-desktop">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="general.html" class="nav-link">General</a></li>
+                    <li><a href="technology.html" class="nav-link">Technology</a></li>
+                    <li><a href="business.html" class="nav-link">Business</a></li>
+                    <li><a href="sports.html" class="nav-link">Sports</a></li>
+                    <li><a href="entertainment.html" class="nav-link">Entertainment</a></li>
+                    <li><a href="health.html" class="nav-link">Health</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search news...">
+                    <button>
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                    <a href="register.html" class="btn btn-primary">Register</a>
+                </div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="nav-mobile" id="navMobile">
+        <ul class="nav-links-mobile">
+            <li><a href="index.html" class="nav-link-mobile active">Home</a></li>
+            <li><a href="general.html" class="nav-link-mobile">General</a></li>
+            <li><a href="technology.html" class="nav-link-mobile">Technology</a></li>
+            <li><a href="business.html" class="nav-link-mobile">Business</a></li>
+            <li><a href="sports.html" class="nav-link-mobile">Sports</a></li>
+            <li><a href="entertainment.html" class="nav-link-mobile">Entertainment</a></li>
+            <li><a href="health.html" class="nav-link-mobile">Health</a></li>
+            <li><a href="login.html" class="nav-link-mobile">Login</a></li>
+            <li><a href="register.html" class="nav-link-mobile">Register</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section / Breaking News Ticker -->
+    <section class="hero">
+        <div class="breaking-news">
+            <div class="breaking-label">
+                <i class="fas fa-bolt"></i>
+                <span>BREAKING</span>
+            </div>
+            <div class="breaking-ticker">
+                <p>Global tech conference announces groundbreaking AI developments • Stock markets reach new highs amid economic optimism • Climate summit results in historic international agreement</p>
+            </div>
+        </div>
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="hero-content">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=600&fit=crop" alt="Featured News">
+                    </div>
+                    <div class="hero-text">
+                        <span class="category-badge">Technology</span>
+                        <h1>Revolutionary AI Technology Transforms Global Industries</h1>
+                        <p>Major breakthrough in artificial intelligence promises to reshape how businesses operate and people interact with technology in their daily lives.</p>
+                        <a href="technology.html" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="hero-content">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&h=600&fit=crop" alt="Business News">
+                    </div>
+                    <div class="hero-text">
+                        <span class="category-badge">Business</span>
+                        <h1>Stock Markets Rally to Record Highs</h1>
+                        <p>Financial markets experience unprecedented growth as investor confidence reaches new levels across global exchanges.</p>
+                        <a href="business.html" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="hero-content">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200&h=600&fit=crop" alt="Sports News">
+                    </div>
+                    <div class="hero-text">
+                        <span class="category-badge">Sports</span>
+                        <h1>Championship Finals Break Viewership Records</h1>
+                        <p>Historic sporting event attracts a global audience, setting new viewership milestones for the sport.</p>
+                        <a href="sports.html" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+            <div class="slider-dots"></div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <main class="main-content">
+        <div class="container">
+            <section class="news-section" id="gallery">
+                <div class="section-header">
+                    <h2>Photo Gallery</h2>
+                    <span class="view-all">Click an image to preview</span>
+                </div>
+                <div class="gallery-grid">
+                    <img class="gallery-item" src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&h=400&fit=crop" data-full="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=800&fit=crop" data-category="general" alt="Newsroom">
+                    <img class="gallery-item" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&fit=crop" data-full="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=800&fit=crop" data-category="technology" alt="Technology">
+                    <img class="gallery-item" src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop" data-full="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&h=800&fit=crop" data-category="business" alt="Business">
+                    <img class="gallery-item" src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&h=400&fit=crop" data-full="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200&h=800&fit=crop" data-category="sports" alt="Sports">
+                    <img class="gallery-item" src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&h=400&fit=crop" data-full="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200&h=800&fit=crop" data-category="entertainment" alt="Entertainment">
+                    <img class="gallery-item" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop" data-full="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=800&fit=crop" data-category="health" alt="Health">
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <a href="index.html">
+                        <i class="fas fa-newspaper"></i>
+                        <span>NewsHub</span>
+                    </a>
+                </div>
+                <p>Your trusted source for the latest news from around the world.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="general.html">General</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="business.html">Business</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="entertainment.html">Entertainment</a></li>
+                    <li><a href="health.html">Health</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Account</h3>
+                <ul>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="#">My Profile</a></li>
+                    <li><a href="#">Saved Articles</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for daily updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 NewsHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close preview">&times;</button>
+        <img id="lightbox-img" src="" alt="Gallery preview">
+    </div>
+
+    <script>
+        // Simple mobile menu toggle
+        document.getElementById('hamburger').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.getElementById('navMobile').classList.toggle('active');
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

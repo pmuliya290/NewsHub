@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latest business and finance news - NewsHub">
+    <title>Business News - NewsHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-newspaper"></i>
+                    <span>NewsHub</span>
+                </a>
+            </div>
+
+            <nav class="nav-desktop">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="general.html" class="nav-link">General</a></li>
+                    <li><a href="technology.html" class="nav-link">Technology</a></li>
+                    <li><a href="business.html" class="nav-link active">Business</a></li>
+                    <li><a href="sports.html" class="nav-link">Sports</a></li>
+                    <li><a href="entertainment.html" class="nav-link">Entertainment</a></li>
+                    <li><a href="health.html" class="nav-link">Health</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search news...">
+                    <button>
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                    <a href="register.html" class="btn btn-primary">Register</a>
+                </div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="nav-mobile" id="navMobile">
+        <ul class="nav-links-mobile">
+            <li><a href="index.html" class="nav-link-mobile">Home</a></li>
+            <li><a href="general.html" class="nav-link-mobile">General</a></li>
+            <li><a href="technology.html" class="nav-link-mobile">Technology</a></li>
+            <li><a href="business.html" class="nav-link-mobile active">Business</a></li>
+            <li><a href="sports.html" class="nav-link-mobile">Sports</a></li>
+            <li><a href="entertainment.html" class="nav-link-mobile">Entertainment</a></li>
+            <li><a href="health.html" class="nav-link-mobile">Health</a></li>
+            <li><a href="login.html" class="nav-link-mobile">Login</a></li>
+            <li><a href="register.html" class="nav-link-mobile">Register</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Business News Section -->
+            <section class="news-section" id="business">
+                <div class="section-header">
+                    <h2>Business</h2>
+                    <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-card-image">
+                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&h=200&fit=crop" alt="News Image">
+                        </div>
+                        <div class="news-card-content">
+                            <span class="news-card-badge">Business</span>
+                            <h3 class="news-card-title">Stock Markets Rally to Record Highs</h3>
+                            <p class="news-card-description">Financial markets experience unprecedented growth as investor confidence reaches new levels.</p>
+                            <div class="news-card-meta">
+                                <span><i class="far fa-clock"></i> 30 minutes ago</span>
+                                <span><i class="far fa-newspaper"></i> Finance</span>
+                            </div>
+                            <a href="#" class="news-card-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-card-image">
+                            <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=400&h=200&fit=crop" alt="News Image">
+                        </div>
+                        <div class="news-card-content">
+                            <span class="news-card-badge">Business</span>
+                            <h3 class="news-card-title">Startup Ecosystem Thrives Globally</h3>
+                            <p class="news-card-description">Entrepreneurial activity surges worldwide as new business models and technologies emerge.</p>
+                            <div class="news-card-meta">
+                                <span><i class="far fa-clock"></i> 4 hours ago</span>
+                                <span><i class="far fa-newspaper"></i> Startups</span>
+                            </div>
+                            <a href="#" class="news-card-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-card-image">
+                            <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&h=200&fit=crop" alt="News Image">
+                        </div>
+                        <div class="news-card-content">
+                            <span class="news-card-badge">Business</span>
+                            <h3 class="news-card-title">Remote Work Reshapes Corporate Culture</h3>
+                            <p class="news-card-description">Companies adapt to hybrid work models, changing traditional office dynamics permanently.</p>
+                            <div class="news-card-meta">
+                                <span><i class="far fa-clock"></i> 7 hours ago</span>
+                                <span><i class="far fa-newspaper"></i> Workplace</span>
+                            </div>
+                            <a href="#" class="news-card-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <a href="index.html">
+                        <i class="fas fa-newspaper"></i>
+                        <span>NewsHub</span>
+                    </a>
+                </div>
+                <p>Your trusted source for the latest news from around the world.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="general.html">General</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="business.html">Business</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="entertainment.html">Entertainment</a></li>
+                    <li><a href="health.html">Health</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Account</h3>
+                <ul>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="#">My Profile</a></li>
+                    <li><a href="#">Saved Articles</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for daily updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 NewsHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple mobile menu toggle
+        document.getElementById('hamburger').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.getElementById('navMobile').classList.toggle('active');
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
